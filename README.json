@@ -23,7 +23,7 @@
                     "open_issues": 56,
                     "owner": "QwenLM",
                     "repo": "Qwen3-VL-Embedding",
-                    "stars": 1436,
+                    "stars": 1437,
                     "topics": []
                   },
                   "first_seen": "2026-11-15T19:26:54.941Z"
@@ -44,7 +44,7 @@
                     "open_issues": 150,
                     "owner": "facebookresearch",
                     "repo": "mmf",
-                    "stars": 5633,
+                    "stars": 5634,
                     "topics": [
                       "captioning",
                       "deep-learning",
@@ -109,7 +109,7 @@
                     "open_issues": 93,
                     "owner": "facebookresearch",
                     "repo": "ImageBind",
-                    "stars": 9085,
+                    "stars": 9087,
                     "topics": []
                   },
                   "first_seen": "2026-11-15T19:26:54.941Z"
@@ -130,7 +130,7 @@
                     "open_issues": 273,
                     "owner": "openai",
                     "repo": "CLIP",
-                    "stars": 34684,
+                    "stars": 34690,
                     "topics": [
                       "deep-learning",
                       "machine-learning"
@@ -240,11 +240,11 @@
                     "id": 1437890793,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-18T10:03:54Z",
+                    "last_commit": "2026-12-02T11:03:13Z",
                     "open_issues": 6,
                     "owner": "OpenSenseNova",
                     "repo": "SenseNova-Loop",
-                    "stars": 351,
+                    "stars": 357,
                     "topics": []
                   },
                   "first_seen": "2026-11-15T19:26:54.941Z"
@@ -296,11 +296,11 @@
                     "id": 1273138090,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T02:19:17Z",
+                    "last_commit": "2026-12-02T10:23:54Z",
                     "open_issues": 98,
                     "owner": "baidu",
                     "repo": "Unlimited-OCR",
-                    "stars": 32980,
+                    "stars": 33034,
                     "topics": []
                   },
                   "first_seen": "2026-11-15T19:26:54.941Z"
@@ -318,10 +318,10 @@
                     "language": "Jupyter Notebook",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-24T07:28:04Z",
-                    "open_issues": 11,
+                    "open_issues": 12,
                     "owner": "Tencent",
                     "repo": "WeVisOne-VL",
-                    "stars": 1320,
+                    "stars": 1330,
                     "topics": []
                   },
                   "first_seen": "2026-11-15T19:26:54.941Z"
@@ -363,7 +363,7 @@
                     "open_issues": 2,
                     "owner": "Tencent",
                     "repo": "WeVisDoc",
-                    "stars": 523,
+                    "stars": 524,
                     "topics": []
                   },
                   "first_seen": "2026-10-19T19:27:17.786Z"
@@ -380,11 +380,11 @@
                     "id": 155220641,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T03:27:42Z",
-                    "open_issues": 1242,
+                    "last_commit": "2026-12-02T11:53:45Z",
+                    "open_issues": 1236,
                     "owner": "huggingface",
                     "repo": "transformers",
-                    "stars": 169446,
+                    "stars": 169517,
                     "topics": [
                       "audio",
                       "deep-learning",
@@ -425,7 +425,7 @@
                     "open_issues": 301,
                     "owner": "PaddlePaddle",
                     "repo": "PaddleOCR",
-                    "stars": 93521,
+                    "stars": 93614,
                     "topics": [
                       "ai4science",
                       "chineseocr",
@@ -460,7 +460,7 @@
                     "open_issues": 301,
                     "owner": "PaddlePaddle",
                     "repo": "PaddleOCR",
-                    "stars": 93521,
+                    "stars": 93614,
                     "topics": [
                       "ai4science",
                       "chineseocr",
@@ -495,7 +495,7 @@
                     "open_issues": 16,
                     "owner": "zai-org",
                     "repo": "GLM-V",
-                    "stars": 2409,
+                    "stars": 2410,
                     "topics": [
                       "image2text",
                       "reasoning",
@@ -539,7 +539,7 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2026-07-02T14:05:09Z",
-                    "open_issues": 7,
+                    "open_issues": 6,
                     "owner": "MCG-NJU",
                     "repo": "Video-o3",
                     "stars": 133,
@@ -605,7 +605,7 @@
                     "open_issues": 5,
                     "owner": "MCG-NJU",
                     "repo": "OneStreamer",
-                    "stars": 256,
+                    "stars": 257,
                     "topics": []
                   },
                   "first_seen": "2026-10-18T16:50:58.431Z"
@@ -643,11 +643,11 @@
                     "id": 155220641,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T03:27:42Z",
-                    "open_issues": 1242,
+                    "last_commit": "2026-12-02T11:53:45Z",
+                    "open_issues": 1236,
                     "owner": "huggingface",
                     "repo": "transformers",
-                    "stars": 169446,
+                    "stars": 169517,
                     "topics": [
                       "audio",
                       "deep-learning",
@@ -684,11 +684,11 @@
                     "id": 155220641,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T03:27:42Z",
-                    "open_issues": 1242,
+                    "last_commit": "2026-12-02T11:53:45Z",
+                    "open_issues": 1236,
                     "owner": "huggingface",
                     "repo": "transformers",
-                    "stars": 169446,
+                    "stars": 169517,
                     "topics": [
                       "audio",
                       "deep-learning",
@@ -725,11 +725,11 @@
                     "id": 155220641,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T03:27:42Z",
-                    "open_issues": 1242,
+                    "last_commit": "2026-12-02T11:53:45Z",
+                    "open_issues": 1236,
                     "owner": "huggingface",
                     "repo": "transformers",
-                    "stars": 169446,
+                    "stars": 169517,
                     "topics": [
                       "audio",
                       "deep-learning",
@@ -767,10 +767,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T14:49:39Z",
-                    "open_issues": 66,
+                    "open_issues": 67,
                     "owner": "OpenBMB",
                     "repo": "MiniCPM-V",
-                    "stars": 27215,
+                    "stars": 27221,
                     "topics": [
                       "minicpm",
                       "minicpm-o",
@@ -792,11 +792,11 @@
                     "id": 1058015331,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-18T23:28:19Z",
+                    "last_commit": "2026-12-01T13:09:54Z",
                     "open_issues": 64,
                     "owner": "EvolvingLMMs-Lab",
                     "repo": "LLaVA-OneVision-2.5",
-                    "stars": 1259,
+                    "stars": 1260,
                     "topics": [
                       "llava",
                       "llava-onevision",
@@ -824,7 +824,7 @@
                     "open_issues": 301,
                     "owner": "PaddlePaddle",
                     "repo": "PaddleOCR",
-                    "stars": 93521,
+                    "stars": 93614,
                     "topics": [
                       "ai4science",
                       "chineseocr",
@@ -880,7 +880,7 @@
                     "open_issues": 230,
                     "owner": "Ucas-HaoranWei",
                     "repo": "GOT-OCR2.0",
-                    "stars": 8229,
+                    "stars": 8230,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -919,10 +919,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T14:49:39Z",
-                    "open_issues": 66,
+                    "open_issues": 67,
                     "owner": "OpenBMB",
                     "repo": "MiniCPM-V",
-                    "stars": 27215,
+                    "stars": 27221,
                     "topics": [
                       "minicpm",
                       "minicpm-o",
@@ -948,7 +948,7 @@
                     "open_issues": 123,
                     "owner": "deepseek-ai",
                     "repo": "DeepSeek-VL2",
-                    "stars": 5419,
+                    "stars": 5420,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -969,7 +969,7 @@
                     "open_issues": 48,
                     "owner": "cambrian-mllm",
                     "repo": "cambrian",
-                    "stars": 2011,
+                    "stars": 2012,
                     "topics": [
                       "chatbot",
                       "clip",
@@ -1039,7 +1039,7 @@
                     "open_issues": 319,
                     "owner": "OpenGVLab",
                     "repo": "InternVL",
-                    "stars": 10172,
+                    "stars": 10176,
                     "topics": [
                       "gpt",
                       "gpt-4o",
@@ -1070,10 +1070,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-07-15T14:04:16Z",
-                    "open_issues": 86,
+                    "open_issues": 85,
                     "owner": "ATH-MaaS",
                     "repo": "Ovis",
-                    "stars": 1540,
+                    "stars": 1541,
                     "topics": [
                       "chatbot",
                       "llama3",
@@ -1103,7 +1103,7 @@
                     "open_issues": 20,
                     "owner": "Yuliang-Liu",
                     "repo": "Monkey",
-                    "stars": 1955,
+                    "stars": 1956,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -1171,7 +1171,7 @@
                     "open_issues": 108,
                     "owner": "Ucas-HaoranWei",
                     "repo": "Vary",
-                    "stars": 1881,
+                    "stars": 1882,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -1265,7 +1265,7 @@
                     "open_issues": 8,
                     "owner": "apple-aiml-research",
                     "repo": "ml-ferret",
-                    "stars": 8647,
+                    "stars": 8649,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -1286,7 +1286,7 @@
                     "open_issues": 1140,
                     "owner": "haotian-liu",
                     "repo": "LLaVA",
-                    "stars": 25097,
+                    "stars": 25100,
                     "topics": [
                       "chatbot",
                       "chatgpt",
@@ -1342,7 +1342,7 @@
                     "open_issues": 9,
                     "owner": "Sage-PhysicalAI",
                     "repo": "PointLLM",
-                    "stars": 1066,
+                    "stars": 1065,
                     "topics": [
                       "3d",
                       "chatbot",
@@ -1609,7 +1609,7 @@
                     "open_issues": 1140,
                     "owner": "haotian-liu",
                     "repo": "LLaVA",
-                    "stars": 25097,
+                    "stars": 25100,
                     "topics": [
                       "chatbot",
                       "chatgpt",
@@ -1651,7 +1651,7 @@
                     "open_issues": 69,
                     "owner": "DAMO-NLP-SG",
                     "repo": "Video-LLaMA",
-                    "stars": 3138,
+                    "stars": 3139,
                     "topics": [
                       "blip2",
                       "cross-modal-pretraining",
@@ -1791,7 +1791,7 @@
                     "open_issues": 375,
                     "owner": "Vision-CAIR",
                     "repo": "MiniGPT-4",
-                    "stars": 25549,
+                    "stars": 25548,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -1852,7 +1852,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22252,
+                    "stars": 22254,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -1894,7 +1894,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22252,
+                    "stars": 22254,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -1943,7 +1943,7 @@
                     "open_issues": 1,
                     "owner": "OpenBMB",
                     "repo": "MiniCPM-OCR",
-                    "stars": 1139,
+                    "stars": 1159,
                     "topics": [
                       "image2text",
                       "minicpm-v",
@@ -1965,10 +1965,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T14:49:39Z",
-                    "open_issues": 66,
+                    "open_issues": 67,
                     "owner": "OpenBMB",
                     "repo": "MiniCPM-V",
-                    "stars": 27215,
+                    "stars": 27221,
                     "topics": [
                       "minicpm",
                       "minicpm-o",
@@ -1994,7 +1994,7 @@
                     "open_issues": 9,
                     "owner": "allenai",
                     "repo": "molmo2",
-                    "stars": 770,
+                    "stars": 771,
                     "topics": []
                   },
                   "first_seen": "2026-10-19T19:27:17.786Z"
@@ -2015,7 +2015,7 @@
                     "open_issues": 9,
                     "owner": "allenai",
                     "repo": "molmo2",
-                    "stars": 770,
+                    "stars": 771,
                     "topics": []
                   },
                   "first_seen": "2026-10-19T19:27:17.786Z"
@@ -2036,7 +2036,7 @@
                     "open_issues": 73,
                     "owner": "X-PLUG",
                     "repo": "mPLUG-DocOwl",
-                    "stars": 2404,
+                    "stars": 2405,
                     "topics": [
                       "chart-understanding",
                       "document-understanding",
@@ -2091,7 +2091,7 @@
                     "open_issues": 3,
                     "owner": "LG-AI-EXAONE",
                     "repo": "EXAONE-4.5",
-                    "stars": 46,
+                    "stars": 47,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -2154,7 +2154,7 @@
                     "open_issues": 73,
                     "owner": "X-PLUG",
                     "repo": "mPLUG-DocOwl",
-                    "stars": 2404,
+                    "stars": 2405,
                     "topics": [
                       "chart-understanding",
                       "document-understanding",
@@ -2185,11 +2185,11 @@
                     "id": 1069235905,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T18:19:32Z",
+                    "last_commit": "2026-12-01T14:12:08Z",
                     "open_issues": 116,
                     "owner": "NVIDIA-NeMo",
                     "repo": "Nemotron",
-                    "stars": 2418,
+                    "stars": 2427,
                     "topics": [
                       "ai",
                       "fine-tuning",
@@ -2281,10 +2281,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T14:49:39Z",
-                "open_issues": 66,
+                "open_issues": 67,
                 "owner": "OpenBMB",
                 "repo": "MiniCPM-V",
-                "stars": 27215,
+                "stars": 27221,
                 "topics": [
                   "minicpm",
                   "minicpm-o",
@@ -2306,11 +2306,11 @@
                 "id": 949546994,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T03:48:07Z",
-                "open_issues": 1500,
+                "last_commit": "2026-12-02T11:55:33Z",
+                "open_issues": 1503,
                 "owner": "NVIDIA-NeMo",
                 "repo": "RL",
-                "stars": 2172,
+                "stars": 2175,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -2445,7 +2445,7 @@
                 "open_issues": 6,
                 "owner": "QwenLM",
                 "repo": "Qwen3-Omni",
-                "stars": 4125,
+                "stars": 4127,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -2466,7 +2466,7 @@
                 "open_issues": 225,
                 "owner": "QwenLM",
                 "repo": "Qwen2.5-Omni",
-                "stars": 4100,
+                "stars": 4103,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -2484,10 +2484,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T14:49:39Z",
-                "open_issues": 66,
+                "open_issues": 67,
                 "owner": "OpenBMB",
                 "repo": "MiniCPM-V",
-                "stars": 27215,
+                "stars": 27221,
                 "topics": [
                   "minicpm",
                   "minicpm-o",
@@ -2555,7 +2555,7 @@
                 "open_issues": 60,
                 "owner": "VITA-MLLM",
                 "repo": "VITA",
-                "stars": 2541,
+                "stars": 2542,
                 "topics": [
                   "large-multimodal-models",
                   "multimodal-large-language-models",
@@ -2582,7 +2582,7 @@
                 "open_issues": 60,
                 "owner": "VITA-MLLM",
                 "repo": "VITA",
-                "stars": 2541,
+                "stars": 2542,
                 "topics": [
                   "large-multimodal-models",
                   "multimodal-large-language-models",
@@ -2865,7 +2865,7 @@
                     "open_issues": 241,
                     "owner": "QwenLM",
                     "repo": "Qwen-Image",
-                    "stars": 8512,
+                    "stars": 8513,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:11:21.734Z"
@@ -2978,7 +2978,7 @@
                     "open_issues": 46,
                     "owner": "Gen-Verse",
                     "repo": "MMaDA",
-                    "stars": 1677,
+                    "stars": 1678,
                     "topics": [
                       "diffusion-models",
                       "llm-reasoning",
@@ -3075,7 +3075,7 @@
                         "open_issues": 37,
                         "owner": "GAIR-NLP",
                         "repo": "anole",
-                        "stars": 845,
+                        "stars": 846,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:11:21.734Z"
@@ -3253,7 +3253,7 @@
                         "open_issues": 66,
                         "owner": "baaivision",
                         "repo": "Emu3",
-                        "stars": 2457,
+                        "stars": 2458,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:11:21.734Z"
@@ -3465,7 +3465,7 @@
                         "open_issues": 19,
                         "owner": "mit-han-lab",
                         "repo": "vila-u",
-                        "stars": 428,
+                        "stars": 427,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:11:21.734Z"
@@ -3854,7 +3854,7 @@
                         "open_issues": 9,
                         "owner": "ByteVisionLab",
                         "repo": "TokenFlow",
-                        "stars": 472,
+                        "stars": 473,
                         "topics": [
                           "large-language-models",
                           "multimodal-understanding",
@@ -3915,7 +3915,7 @@
                         "open_issues": 75,
                         "owner": "showlab",
                         "repo": "Show-o",
-                        "stars": 1986,
+                        "stars": 1987,
                         "topics": [
                           "diffusion-models",
                           "large-language-models",
@@ -3968,7 +3968,7 @@
                         "open_issues": 1,
                         "owner": "KangLiao929",
                         "repo": "Puffin",
-                        "stars": 523,
+                        "stars": 524,
                         "topics": []
                       },
                       "first_seen": "2026-10-19T19:27:17.786Z"
@@ -3989,7 +3989,7 @@
                         "open_issues": 0,
                         "owner": "Lxiangyue",
                         "repo": "Rosetta",
-                        "stars": 15,
+                        "stars": 16,
                         "topics": []
                       },
                       "first_seen": "2026-10-19T19:27:17.786Z"
@@ -4031,7 +4031,7 @@
                         "open_issues": 16,
                         "owner": "bytedance",
                         "repo": "Lance",
-                        "stars": 1373,
+                        "stars": 1376,
                         "topics": [
                           "image-editing",
                           "image-generation",
@@ -4168,7 +4168,7 @@
                         "open_issues": 3,
                         "owner": "ATH-MaaS",
                         "repo": "Ovis-U1",
-                        "stars": 452,
+                        "stars": 453,
                         "topics": [
                           "image-editing",
                           "multimodal-large-language-models",
@@ -4193,7 +4193,7 @@
                         "open_issues": 100,
                         "owner": "VectorSpaceLab",
                         "repo": "OmniGen2",
-                        "stars": 4119,
+                        "stars": 4121,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:11:21.734Z"
@@ -4214,7 +4214,7 @@
                         "open_issues": 75,
                         "owner": "showlab",
                         "repo": "Show-o",
-                        "stars": 1986,
+                        "stars": 1987,
                         "topics": [
                           "diffusion-models",
                           "large-language-models",
@@ -4239,7 +4239,7 @@
                         "open_issues": 15,
                         "owner": "PKU-YuanGroup",
                         "repo": "UniWorld",
-                        "stars": 897,
+                        "stars": 898,
                         "topics": [
                           "diffusion",
                           "high-level-feature",
@@ -4291,7 +4291,7 @@
                         "open_issues": 155,
                         "owner": "ByteDance-Seed",
                         "repo": "Bagel",
-                        "stars": 6230,
+                        "stars": 6232,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T23:11:21.734Z"
@@ -4434,11 +4434,11 @@
                 "id": 910176789,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-19T05:20:52Z",
-                "open_issues": 14,
+                "last_commit": "2026-12-02T07:09:28Z",
+                "open_issues": 15,
                 "owner": "NVIDIA",
                 "repo": "cosmos",
-                "stars": 12500,
+                "stars": 12520,
                 "topics": []
               },
               "first_seen": "2026-11-15T19:26:54.941Z"
@@ -4588,7 +4588,7 @@
                 "open_issues": 2,
                 "owner": "OpenVisionBanana",
                 "repo": "OpenVisionBanana",
-                "stars": 185,
+                "stars": 191,
                 "topics": []
               },
               "first_seen": "2026-11-15T19:26:54.941Z"
@@ -4763,7 +4763,7 @@
                 "open_issues": 9,
                 "owner": "QwenLM",
                 "repo": "Qwen3.8-Flash-Next",
-                "stars": 492,
+                "stars": 493,
                 "topics": []
               },
               "first_seen": "2026-09-14T18:50:56.000Z"
@@ -4784,7 +4784,7 @@
                 "open_issues": 9,
                 "owner": "QwenLM",
                 "repo": "Qwen3.8",
-                "stars": 4493,
+                "stars": 4505,
                 "topics": []
               },
               "first_seen": "2026-09-14T18:50:56.000Z"
@@ -4805,7 +4805,7 @@
                 "open_issues": 9,
                 "owner": "QwenLM",
                 "repo": "Qwen3.8",
-                "stars": 4493,
+                "stars": 4505,
                 "topics": []
               },
               "first_seen": "2026-09-14T18:50:56.000Z"
@@ -4823,10 +4823,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T06:24:56Z",
-                "open_issues": 23,
+                "open_issues": 24,
                 "owner": "OpenSenseNova",
                 "repo": "SenseNova-U1",
-                "stars": 7117,
+                "stars": 7125,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -4844,10 +4844,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T06:24:56Z",
-                "open_issues": 23,
+                "open_issues": 24,
                 "owner": "OpenSenseNova",
                 "repo": "SenseNova-U1",
-                "stars": 7117,
+                "stars": 7125,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -4868,7 +4868,7 @@
                 "open_issues": 33,
                 "owner": "baaivision",
                 "repo": "Emu3.5",
-                "stars": 1568,
+                "stars": 1570,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -4889,7 +4889,7 @@
                 "open_issues": 66,
                 "owner": "baaivision",
                 "repo": "Emu3",
-                "stars": 2457,
+                "stars": 2458,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -4931,7 +4931,7 @@
                 "open_issues": 75,
                 "owner": "showlab",
                 "repo": "Show-o",
-                "stars": 1986,
+                "stars": 1987,
                 "topics": [
                   "diffusion-models",
                   "large-language-models",
@@ -4956,7 +4956,7 @@
                 "open_issues": 75,
                 "owner": "showlab",
                 "repo": "Show-o",
-                "stars": 1986,
+                "stars": 1987,
                 "topics": [
                   "diffusion-models",
                   "large-language-models",
@@ -5005,11 +5005,11 @@
                 "id": 1058015331,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-18T23:28:19Z",
+                "last_commit": "2026-12-01T13:09:54Z",
                 "open_issues": 64,
                 "owner": "EvolvingLMMs-Lab",
                 "repo": "LLaVA-OneVision-2.5",
-                "stars": 1259,
+                "stars": 1260,
                 "topics": [
                   "llava",
                   "llava-onevision",
@@ -5041,10 +5041,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-10T11:50:43Z",
-                "open_issues": 21,
+                "open_issues": 23,
                 "owner": "QwenLM",
                 "repo": "Qwen-MM-Plugins",
-                "stars": 3227,
+                "stars": 3229,
                 "topics": []
               },
               "first_seen": "2026-11-15T19:26:54.941Z"
@@ -5099,7 +5099,7 @@
                 "open_issues": 15,
                 "owner": "pliang279",
                 "repo": "awesome-multimodal-ml",
-                "stars": 6960,
+                "stars": 6959,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -5129,7 +5129,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-29T06:10:45Z",
-                "open_issues": 122,
+                "open_issues": 123,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
                 "stars": 18098,
@@ -5350,7 +5350,7 @@
                 "open_issues": 2,
                 "owner": "AIFrontierLab",
                 "repo": "TorchUMM",
-                "stars": 609,
+                "stars": 611,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -5367,8 +5367,8 @@
                 "id": 768612800,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T15:02:45Z",
-                "open_issues": 22,
+                "last_commit": "2026-12-01T15:09:13Z",
+                "open_issues": 27,
                 "owner": "EvolvingLMMs-Lab",
                 "repo": "lmms-eval",
                 "stars": 4515,
@@ -5462,11 +5462,11 @@
                 "id": 664913876,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T14:38:10Z",
-                "open_issues": 428,
+                "last_commit": "2026-12-02T10:57:16Z",
+                "open_issues": 433,
                 "owner": "InternLM",
                 "repo": "xtuner",
-                "stars": 5222,
+                "stars": 5223,
                 "topics": [
                   "agent",
                   "deepseek-v3",
@@ -5495,11 +5495,11 @@
                 "id": 646410686,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:26:36Z",
-                "open_issues": 1278,
+                "last_commit": "2026-12-01T09:58:55Z",
+                "open_issues": 1285,
                 "owner": "hiyouga",
                 "repo": "LlamaFactory",
-                "stars": 76332,
+                "stars": 76355,
                 "topics": [
                   "agent",
                   "ai",
@@ -5565,11 +5565,11 @@
                 "id": 237085793,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T06:39:43Z",
+                "last_commit": "2026-12-01T04:22:07Z",
                 "open_issues": 333,
                 "owner": "deepspeedai",
                 "repo": "DeepSpeedExamples",
-                "stars": 6839,
+                "stars": 6840,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:21.734Z"
@@ -5817,11 +5817,11 @@
                     "id": 1273138090,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T02:19:17Z",
+                    "last_commit": "2026-12-02T10:23:54Z",
                     "open_issues": 98,
                     "owner": "baidu",
                     "repo": "Unlimited-OCR",
-                    "stars": 32980,
+                    "stars": 33034,
                     "topics": []
                   },
                   "first_seen": "2026-11-15T19:26:54.941Z"
@@ -5839,7 +5839,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-21T05:08:44Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "VisionXLab",
                     "repo": "EvaOmni",
                     "stars": 26,
@@ -5932,7 +5932,7 @@
                     "open_issues": 11,
                     "owner": "MME-Benchmarks",
                     "repo": "Video-MME",
-                    "stars": 807,
+                    "stars": 808,
                     "topics": [
                       "large-language-models",
                       "large-vision-language-models",
@@ -5999,7 +5999,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:10:10.589Z",
+    "last_updated": "2026-12-02T11:57:56.156Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Multimodal Modeling [Covers MLLM, UMM, and NMM]",
